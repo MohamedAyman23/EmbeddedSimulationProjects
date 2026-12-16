@@ -25,7 +25,7 @@ Each folder holds a Proteus project file (`.pdsprj`) and a `Project Backups` fol
 ## Tools
 
 - Proteus 8 or later
-- C for the microcontroller firmware (AVR / PIC, for example ATmega32)
+- C firmware for the PIC18F4620, built with MPLAB X and XC8
 
 ## Running a simulation
 
